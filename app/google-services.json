@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "652067161096",
+    "project_id": "facebook-74e5e",
+    "storage_bucket": "facebook-74e5e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652067161096:android:9c7c29ee554f31a524bdbd",
+        "android_client_info": {
+          "package_name": "com.fekadu.facebook"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "652067161096-2150aoa33mhum8v9b09ohvbacgrlgsp9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBW2nwwiMzqhmFE2ohyopV5VU00q_3UeJk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "652067161096-2150aoa33mhum8v9b09ohvbacgrlgsp9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
